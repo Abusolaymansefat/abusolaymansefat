@@ -1,8 +1,8 @@
-# 👋 Hi, I'm Abu Solayman Sefat
-<p>
-  🚀 MERN Stack Developer | 💻 Frontend Web Developer
+ <h1 align="center">👋 Hi, I'm Abu Solayman Sefat <h1/>
+<p align ="center">
+ Full-Stack Developer - TypeScript, Next.js, Node.js, Express.js <br/>
+I build real-time systems. AI-powered app and production Backends
 </p>
-
 
 <p>
   📍 Dhaka, Bangladesh &nbsp;&nbsp;•&nbsp;&nbsp;  
@@ -13,7 +13,7 @@
 
 ---
 
-## :mailbox: Reach Me Out
+## :mailbox: Reach Out to Me
 
 <br />
 
