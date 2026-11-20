@@ -26,7 +26,7 @@ I build real-time systems. AI-powered app and production Backends
     <img src="https://img.shields.io/badge/Gmail-d14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 
-  <a href="https://portfolio-tau-jet-53.vercel.app/" target="_blank">
+  <a href="https://abusolaymansefat.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 
@@ -38,9 +38,9 @@ I build real-time systems. AI-powered app and production Backends
 # 🙋 About Me 
 💻 Passionate Full Stack Developer 
 
-🚀 I enjoy building scalable web applications using React, Next.js, Express.js and Node.js. 
+🚀 I enjoy building scalable web applications using React, Next.js, Express.js, and Node.js. 
 
-🌱 Currently learning advanced Full Stack Development with Next.js, TypeScript, Prisma ORM & PostgreSQL. 
+🌱 Currently learning advanced full-stack development with Next.js, TypeScript, Prisma ORM & PostgreSQL. 
 
 🎯 My goal is to become a Software Engineer who builds high-performance and scalable applications.
 
